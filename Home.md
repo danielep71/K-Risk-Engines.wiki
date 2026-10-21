@@ -20,4 +20,4 @@ K-Risk Engines is a single entry point to independent financial risk models and 
 
 Agreement with a benchmark supports a review; it does not by itself establish model validity or regulatory compliance. Consult each project’s source documentation for its current limitations.
 
-An independent project by Daniele Penza. Not an official product of, or endorsed by, KPMG.
+An independent project by Daniele Penza.
