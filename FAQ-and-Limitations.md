@@ -63,7 +63,7 @@ There is a [proposed direction](Roadmap), without committed dates. A candidate i
 <details>
 <summary>📈 <b>Do the traffic badges show how many people use the engines?</b></summary>
 
-No. They show GitHub repository traffic for the hub, not website visitors, and clone counts include the hub's own CI checkouts and the owner's clones.
+No. They show GitHub repository traffic for the hub, not website visitors, and clone counts include the hub's own CI checkouts and clones made while maintaining it.
 </details>
 
 <details>

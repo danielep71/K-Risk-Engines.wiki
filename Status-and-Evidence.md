@@ -21,7 +21,7 @@ The hub shows, for each engine, what the engine's **own** sources say about its 
 ## 📸 A snapshot, not a dashboard
 
 - 🕖 A daily workflow reads each engine repository's default-branch README, selected evidence documents, published stable releases and milestones, and **proposes** the update as a pull request.
-- 👀 The owner reviews and merges it; the proposal is never merged automatically.
+- 👀 It is reviewed and merged by hand; the proposal is never merged automatically.
 - 🔗 Every quoted passage links to the **pinned commit** it came from, with a content SHA-256, so the captured evidence can be re-checked.
 - 📝 Status passages are quoted in full (formatting removed), not generated or paraphrased by a language model.
 - 🧭 The last closed milestone is chosen by its closing date, not by version number, issue count or last modification.

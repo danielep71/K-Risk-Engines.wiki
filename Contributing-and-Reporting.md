@@ -43,7 +43,7 @@ The hub's issue forms ask for these. Blank issues are disabled so that every rep
 
 ## 🚦 What happens next
 
-The owner assigns a milestone and confirms the priority during triage.
+A milestone is assigned and the priority confirmed during triage.
 
 | Priority | Meaning |
 | --- | --- |

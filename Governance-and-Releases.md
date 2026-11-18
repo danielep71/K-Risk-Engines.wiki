@@ -22,8 +22,8 @@ A hub change never authorises a change or a release in an engine repository.
 | Branch | Role |
 | --- | --- |
 | 🟢 `main` | Published hub source; GitHub Pages deploys from it. Changes arrive only through pull requests merged with a merge commit |
-| 🔵 `release/X.Y.Z` (active) | The active release branch: base for task branches and task pull requests. [`GOVERNANCE.md`](https://github.com/danielep71/K-Risk-Engines/blob/main/GOVERNANCE.md#-branches-and-publication) names which one is active |
-| ⚪ Older `release/X.Y.Z` | Released versions, kept for reference; nothing targets them |
+| 🔵 `release/1.2.0` (active) | The active release branch: base for task branches and task pull requests, with the **v1.2.0 - Hub maintenance and security** milestone. [`GOVERNANCE.md`](https://github.com/danielep71/K-Risk-Engines/blob/main/GOVERNANCE.md#-branches-and-publication) names which one is active |
+| 🏷️ `vX.Y.Z` tags | A published release is identified by its tag (`v1.0.0`, `v1.1.0`); its release branch is deleted after publication |
 | 🟡 `fix/…` `docs/…` `ci/…` `test/…` | Short-lived task branches, deleted after merge |
 | 🟣 `traffic-history` | Generated repository analytics; never merged anywhere |
 
@@ -34,7 +34,7 @@ A hub change never authorises a change or a release in an engine repository.
 3. 🔀 A **pull request** targets the active release branch; the checks run on every pull request.
 4. 🔎 Every review finding is fixed or answered, and the **final head** is reviewed after the last push.
 5. 🧱 It is **squash-merged** into the release branch.
-6. 🚀 The release branch is **integrated into `main`** with a merge commit, after the owner's approval.
+6. 🚀 The release branch is **integrated into `main`** with a merge commit, after explicit approval.
 7. 🌐 `main` deploys the website and the documentation portal, and the live pages are checked.
 
 ## 🎫 Issues, milestones and priorities
@@ -43,7 +43,7 @@ A hub change never authorises a change or a release in an engine repository.
 | --- | --- |
 | 🎯 **Milestone** | Every issue has one; release work uses `vX.Y.Z - <title>`. Pull requests carry none, a workflow removes them |
 | 🚦 **Priority** | Exactly one of the labels below |
-| 📅 **Dates** | A start date and a target end date (Europe/Rome), the latter before the milestone's due date |
+| 📅 **Dates** | A start date and a target end date (Europe/Rome): the start is not after the target, and the target is before the milestone's due date |
 | 🔗 **Dependencies** | Each prerequisite named as an issue link or `External condition:`, or `None`; `blocked` applies exactly while one holds |
 | ✅ **Closing** | An issue closes only with a Resolution section recording what was done and how it was checked |
 
@@ -53,7 +53,7 @@ A hub change never authorises a change or a release in an engine repository.
 | 🟧 **P2** | Material correctness, robustness or maintainability defect |
 | 🟨 **P3** | Non-blocking quality, testing, documentation, setup or technical-debt work |
 
-A read-only workflow, **Issue triage**, checks these rules on every issue and milestone event.
+A read-only workflow, **Issue triage**, checks these rules on every issue and milestone event, and reports circular dependencies between open issues.
 
 ## 📦 Releases
 
@@ -61,6 +61,7 @@ Each release is dated by a release commit on its release branch, integrated into
 
 | Version | Date | What it is |
 | --- | --- | --- |
+| 🛠️ **v1.2.0** · Hub maintenance and security | In progress, due 31 Jan 2027 | The active maintenance queue on `release/1.2.0`; unreleased, and published only if explicitly requested |
 | 🏷️ [**v1.1.0**](https://github.com/danielep71/K-Risk-Engines/releases/tag/v1.1.0) · Document Portal | 18 Nov 2026 | The documentation portal, K-FRTB-SSA as ninth engine, stricter quality, security and settings controls, and the daily automation |
 | 🏷️ [**v1.0.0**](https://github.com/danielep71/K-Risk-Engines/releases/tag/v1.0.0) · Hub governance | 22 Oct 2026 | First hub release: the website, its documentation and the automation that keeps them current |
 
@@ -71,7 +72,7 @@ Each release's notes record what was **validated** and what was **not validated*
 ## 🛡️ Review before merging
 
 - 🤖 An automated code review runs on each pull request; findings are fixed or answered before merge.
-- 🧑‍⚖️ The owner's approval is required before anything is integrated into `main`.
+- 🧑‍⚖️ Explicit approval is required before anything is integrated into `main`.
 - 📋 Each pull request states what was and was not validated.
 
 ➡️ Next: [automation and quality](Automation-and-Quality) · [contributing and reporting](Contributing-and-Reporting)
